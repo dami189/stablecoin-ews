@@ -1,0 +1,80 @@
+# ============================================
+# STABLECOIN EWS - .gitignore
+# ============================================
+
+# ⚠️ SECRETS - NUNCA subir al repo
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+.env.staging
+apps/**/.env
+apps/**/.env.*
+!apps/**/.env.example
+
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Base de datos local
+*.sql.bak
+pg_data/
+postgres_data/
+redis_data/
+
+# PDFs descargados por el scraper (attestations - temporales)
+apps/api/src/services/d3-automation/**/downloads/*.pdf
+downloads/
+tmp/
+temp/
+
+# Documentos privados / con copyright (propuesta de negocio, papers, libros)
+documentos/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Turbo
+.turbo/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Keys / certificados
+*.pem
+*.key
+*.cert
+*.crt
+
+# Carpetas basura por brace-expansion fallida
+{apps/
+{api/
